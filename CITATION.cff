@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software or build on the Agency Circuit, please cite the paper below."
+title: "The Agency Circuit: A Neuro-Symbolic Architecture for Mitigating Policy Collapse in Reinforcement Learning"
+type: software
+authors:
+  - family-names: Shahid
+    given-names: Mahnoor
+    email: mahnoor.shahid@uni-due.de
+    affiliation: "Universität Duisburg-Essen"
+repository-code: "https://github.com/mahnoor-shahid/AgencyCircuit"
+license: MIT
+keywords:
+  - reinforcement learning
+  - neuro-symbolic
+  - policy collapse
+  - agent resilience
+  - safe exploration
+  - learned helplessness
+preferred-citation:
+  type: conference-paper
+  title: "The Agency Circuit: A Neuro-Symbolic Solution for Mitigating Policy Collapse in Reinforcement Learning"
+  authors:
+    - family-names: Shahid
+      given-names: Mahnoor
+      email: mahnoor.shahid@uni-due.de
+      affiliation: "Universität Duisburg-Essen"
+  collection-title: "Proceedings of the 25th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2026)"
+  conference:
+    name: "25th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2026)"
+    city: "Paphos"
+    country: CY
+  publisher:
+    name: "International Foundation for Autonomous Agents and Multiagent Systems (IFAAMAS)"
+  year: 2026
+  month: 5
+  doi: "10.65109/TRFJ2704"
+  url: "https://doi.org/10.65109/TRFJ2704"
